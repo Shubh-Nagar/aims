@@ -4,11 +4,14 @@ export const site = {
   shortName: 'AIMS',
   parent: 'Amaltas Educational Welfare Society',
   tagline: 'A Sprawling Medical Campus',
-  heroKicker: '27.378 acres of medical education excellence',
+  heroKicker: '45+ acres of medical education excellence',
   address: 'Amaltas Medical College and Hospital Campus, Dewas, Madhya Pradesh - 455001',
   locality: 'Village Bangar, Dewas-Ujjain Highway — 8 km from Dewas',
   phone: '07272-426505',
   phoneHref: 'tel:+917272426505',
+  // Shown in the header top bar and the mobile menu only.
+  headerPhone: '9977544111',
+  headerPhoneHref: 'tel:+919977544111',
   email: 'medical@amaltasgroup.co.in',
   mapsLink: 'https://maps.app.goo.gl/eAeYWQHuBTNvmDiK9',
   mapsEmbed:
@@ -31,11 +34,21 @@ export const helplines = {
   numbers: ['9752440111', '9752443111', '07272-426500'],
 }
 
+// Anti-ragging measures, from the institute's 2026 UGC inspection presentation.
+export const antiRaggingMeasures = [
+  'Regular monitoring by the Anti-Ragging Committee and Anti-Ragging Squad',
+  'CCTV monitoring',
+  'Talks and seminars held as part of an awareness campaign',
+  'Guest lectures by eminent personalities and the SP, Dewas, on the ill effects of ragging',
+  'Anti-ragging posters placed in the college, hospital and hostels',
+  'Mentorship and counselling sessions',
+]
+
 export const stats = [
-  { value: 302, suffix: '', label: 'Seats', note: 'Across UG and PG intake' },
+  { value: 418, suffix: '', label: 'Seats', note: 'MBBS, MD / MS and DM / MCh' },
   { value: 100, suffix: '%', label: 'Placement percentile', note: 'Reported by the institute' },
   { value: 537, suffix: '', label: 'Teachers', note: 'Teaching faculty on roll' },
-  { value: 27.378, suffix: ' acres', label: 'Campus', note: 'Village Bangar, Dewas', decimals: 3 },
+  { value: 45, suffix: '+ acres', label: 'Campus', note: 'Village Bangar, Dewas' },
 ]
 
 // Copy for the full-bleed quote band on the homepage. The line is lifted
@@ -64,10 +77,10 @@ export const recognitions = [
 ]
 
 export const accreditations = [
-  { label: 'Certificate of CMHO', href: '/documents/CMHO.jpeg' },
-  { label: 'Certification of ISO', href: '/documents/ISO.jpeg' },
-  { label: 'Certificate of NABH Accreditation', href: '/documents/NABH.jpeg' },
-  { label: 'Certificate of NABL Accreditation', href: '/documents/NABL.jpeg' },
+  { label: 'Certificate of CMHO', href: '/documents/certificates/CMHO-Certificate.pdf' },
+  { label: 'Certification of ISO', href: '/documents/certificates/ISO-9001-Certificate.pdf' },
+  { label: 'Certificate of NABH Accreditation', href: '/documents/certificates/NABH-Certificate-2025.pdf' },
+  { label: 'Certificate of NABL Accreditation', href: '/documents/certificates/NABL-Certificate-MC-5580.pdf' },
   { label: 'Awards & Achievements', href: '/documents/Awards-and-Achievement.pdf' },
 ]
 
@@ -75,6 +88,10 @@ export const accreditations = [
 // homepage. `href` items open the published PDF; the first is plain text there.
 export const admissionNotices = [
   { label: 'Admission Open for 2026-27' },
+  {
+    label: 'Fees of MBBS, Post Graduate & Speciality Courses',
+    href: '/documents/fees/Fees-Letter-MBBS-PG-Speciality-2026.pdf',
+  },
   {
     label: 'Fees of Super Speciality Courses & Stipend',
     href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2026/08/AIMS.DN_.2026.464-dated-18.08.2026.pdf',
@@ -98,4 +115,71 @@ export const applySteps = [
     title: 'You get ready',
     body: 'Once your application is complete and you have spoken to an admissions representative, you are ready to create your schedule.',
   },
+]
+
+// Institute directory, as published on amaltasmedicalcollege.in/contact
+// (Oct 2026). `contacts` are the named contact persons for each institute.
+export const contactDirectory = [
+  {
+    institute: 'Amaltas Institute of Medical Sciences',
+    image: '/images/institutes/medical-sciences.webp',
+    head: 'Dean — Dr. (Prof.) Abhilash Kumar Pithawa',
+    detail: 'MS, FAIS, FMAS, FIAGES',
+    phones: ['07272-482590'],
+    emails: ['deanmed@amaltasgroup.co.in'],
+    contacts: [{ name: 'Mr. Sunil Soni', phones: ['9893953831', '8085952768'] }],
+  },
+  {
+    institute: 'Amaltas Hospital',
+    image: '/images/institutes/hospital.webp',
+    head: 'Medical Superintendent — Dr. Mahavir Khandelwal',
+    phones: ['07272-426505', '+91 98260-60562'],
+    emails: ['medical@amaltasgroup.co.in'],
+    contacts: [{ name: '24×7 Helpline', phones: ['9752467451', '9752447834'] }],
+  },
+  {
+    institute: 'Amaltas Institute of Nursing Sciences',
+    image: '/images/institutes/nursing.webp',
+    head: 'Principal',
+    phones: ['+91 7880154601', '+91 7880154602'],
+    emails: ['nursingprincipal@amaltasgroup.co.in', 'nursing@amaltasgroup.co.in'],
+    contacts: [],
+  },
+  {
+    institute: 'Amaltas Institute of Homoeopathy',
+    image: '/images/institutes/homoeopathy.webp',
+    head: 'Principal & Medical Superintendent — Dr. Yogendra Bhadoriya',
+    phones: ['7880154606'],
+    emails: ['homoeopathy@amaltasgroup.co.in'],
+    contacts: [{ name: 'Dr. Abhijeet Tayde, Head — H.R.', phones: ['9630098978'] }],
+  },
+  {
+    institute: 'Amaltas Institute of Paramedical Sciences',
+    image: '/images/institutes/paramedical.webp',
+    head: 'Dr. Jagat Rawat',
+    phones: ['+91 7880154603', '7880154604'],
+    emails: ['paramedical@amaltasgroup.co.in'],
+    contacts: [{ name: 'Dr. Pooja', phones: ['6264182588'] }],
+  },
+  {
+    institute: 'Amaltas Institute of Ayurveda',
+    image: '/images/institutes/ayurveda.webp',
+    head: 'Principal — Dr. Anita Ghodke',
+    phones: ['+91 7880154605'],
+    emails: ['ayurveda@amaltasgroup.co.in'],
+    contacts: [{ name: 'Dr. Abhijeet Tayde, Head — H.R.', phones: ['9630098978'] }],
+  },
+  {
+    institute: 'Amaltas Institute of Pharmacy',
+    image: '/images/institutes/pharmacy.webp',
+    head: 'Principal — Dr. Neelam Khan',
+    phones: ['+91 7880154607'],
+    emails: ['amaltaspharmacy@gmail.com'],
+    contacts: [],
+  },
+]
+
+export const admissionsGuidance = [
+  { name: 'Mr. Sunil Soni', phone: '9893953831' },
+  { name: 'Mr. Bharat Bharti', phone: '9893277382' },
 ]

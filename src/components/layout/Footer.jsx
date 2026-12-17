@@ -62,7 +62,7 @@ export default function Footer() {
               Amaltas Institute of Medical Sciences
             </p> */}
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              Supported by the {site.parent}, a 27.378-acre campus at {site.locality}.
+              Supported by the {site.parent}, a 45+ acre campus at {site.locality}.
             </p>
 
             <address className="mt-6 space-y-3 not-italic text-sm text-brand-800">

@@ -15,6 +15,7 @@ const News = lazyWithRetry(() => import('@/pages/News'))
 const ClinicalDepartments = lazyWithRetry(() => import('@/pages/ClinicalDepartments'))
 const ClinicalDepartmentDetail = lazyWithRetry(() => import('@/pages/ClinicalDepartmentDetail'))
 const PreClinicalDepartments = lazyWithRetry(() => import('@/pages/PreClinicalDepartments'))
+const ParaClinicalDepartments = lazyWithRetry(() => import('@/pages/ParaClinicalDepartments'))
 const PreClinicalDepartmentDetail = lazyWithRetry(() => import('@/pages/PreClinicalDepartmentDetail'))
 const ContentPage = lazyWithRetry(() => import('@/pages/ContentPage'))
 const LeadershipPage = lazyWithRetry(() => import('@/pages/LeadershipPage'))
@@ -86,9 +87,21 @@ export default function App() {
             <Route path="how-to-apply" element={<HowToApply />} />
             <Route path="contact" element={<Contact />} />
             <Route path="clinical-departments" element={<ClinicalDepartments />} />
+            <Route
+              path="clinical-departments/surgery-allied"
+              element={<Navigate to="/clinical-departments/general-surgery" replace />}
+            />
             <Route path="clinical-departments/:slug" element={<ClinicalDepartmentDetail />} />
             <Route path="pre-clinical-departments" element={<PreClinicalDepartments />} />
-            <Route path="pre-clinical-departments/:slug" element={<PreClinicalDepartmentDetail />} />
+            <Route
+              path="pre-clinical-departments/:slug"
+              element={<PreClinicalDepartmentDetail basePath="/pre-clinical-departments" />}
+            />
+            <Route path="para-clinical-departments" element={<ParaClinicalDepartments />} />
+            <Route
+              path="para-clinical-departments/:slug"
+              element={<PreClinicalDepartmentDetail basePath="/para-clinical-departments" />}
+            />
             <Route path="antiragging-measures" element={<Antiragging />} />
             <Route path="gallery" element={<Gallery />} />
             <Route path="photogallery" element={<Navigate to="/gallery" replace />} />
@@ -123,7 +136,12 @@ export default function App() {
                   image="/images/facilities/seminar-hall.jpg"
                   only="CME & Academic"
                   path="/cme-conference-academic-activities"
-                  downloadPdf={{ href: '/documents/CMEs-Workshop-Details.pdf', label: 'Download CME & Workshop List (PDF)' }}
+                  downloadPdf={[
+                    { href: '/documents/CMEs-Workshop-Details.pdf', label: 'CME & Workshop List (PDF)' },
+                    { href: '/documents/cme/Department-of-Surgery.pdf', label: 'Department of Surgery' },
+                    { href: '/documents/cme/Department-of-Medicine.pdf', label: 'Department of Medicine' },
+                    { href: '/documents/cme/Department-of-Anaesthesiology.pdf', label: 'Department of Anaesthesiology' },
+                  ]}
                 />
               }
             />

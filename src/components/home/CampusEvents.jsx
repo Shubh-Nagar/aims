@@ -15,10 +15,10 @@ const AUTO_ADVANCE_MS = 6000
 // would pull in a couple of slugs still waiting on a photo.
 const FEATURED_SLUGS = [
   'workshop-on-advanced-medical-techniques',
+  'white-coat-ceremony-2025',
   'graduation-ceremony',
   'orientation-at-aims',
   'womens-day-celebration-2k26',
-  'white-coat-ceremony-2025',
 ]
 
 const events = FEATURED_SLUGS.map((slug) => news.find((item) => item.slug === slug)).filter(Boolean)
@@ -128,7 +128,7 @@ export default function CampusEvents() {
                     <span>Amaltas campus, Dewas</span>
                   </div>
                   <Link
-                    to="/news-press-release"
+                    to={`/events/${current.slug}`}
                     className="group mt-6 inline-flex items-center gap-2 text-sm font-medium text-gold-700"
                   >
                     Read more

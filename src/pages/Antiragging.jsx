@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { helplines, site } from '@/data/site'
+import { antiRaggingMeasures, helplines, site } from '@/data/site'
 import Seo from '@/components/ui/Seo'
 import PageHero from '@/components/ui/PageHero'
 import Reveal from '@/components/ui/Reveal'
@@ -41,6 +41,12 @@ export default function Antiragging() {
                 proactive Anti-Ragging Committee ensures a secure campus, with a dedicated toll-free helpline
                 and additional support lines. We are here to assist and protect our students around the clock.
               </p>
+              <h3 className="mt-8 text-lg">Measures in place</h3>
+              <ul className="prose-aims mt-3 list-disc space-y-1.5 pl-5 text-base">
+                {antiRaggingMeasures.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
             </Reveal>
 
             <Reveal delay={0.08} className="mt-10">

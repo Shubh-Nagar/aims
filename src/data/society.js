@@ -24,9 +24,9 @@ export const society = {
     rows: [
       ['1', 'Mr. Mayankraj Singh Bhadoria', 'President'],
       ['2', 'Mr. Devendra Dubey', 'Vice-President'],
-      ['3', 'Mr. Sunil Sengar', 'Secretary'],
-      ['4', 'Mr. Kuldeep Singh', 'Joint Secretary'],
-      ['5', 'Mr. Tapan Mahajan', 'Treasurer'],
+      ['3', 'Mr. Dhirendra Singh Bhadoria', 'Secretary'],
+      ['4', 'Mr. Kuldeep Singh Sengar', 'Joint Secretary'],
+      ['5', 'Mr. Akhilesh Pal', 'Treasurer'],
       ['6', 'Mr. Dwarkanath Mishra', 'Member'],
       ['7', 'Mr. Manoj Singh', 'Member'],
     ],

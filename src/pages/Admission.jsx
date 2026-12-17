@@ -3,6 +3,20 @@ import Seo from '@/components/ui/Seo'
 import PageHero from '@/components/ui/PageHero'
 import Reveal from '@/components/ui/Reveal'
 import EnquiryForm from '@/components/ui/EnquiryForm'
+import { FileDown } from 'lucide-react'
+
+// As linked from amaltasmedicalcollege.in/admission and the home page.
+const ADMISSION_DOCS = [
+  {
+    label: 'Authorised representative nomination — Rural Service Bond & Seat Leaving Bond',
+    href: '/documents/admission/Rural-Service-Bond-Authorised-Representative-Nomination.pdf',
+  },
+  {
+    label: 'Documents Checklist (UG Counselling 2026-27)',
+    href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2026/08/Documents-Checklist.pdf',
+  },
+  { label: 'Fees of MBBS, Post Graduate & Speciality Courses', href: '/documents/fees/Fees-Letter-MBBS-PG-Speciality-2026.pdf' },
+]
 
 export default function Admission() {
   return (
@@ -55,6 +69,25 @@ export default function Admission() {
                   {site.email}
                 </a>
               </p>
+            </Reveal>
+
+            <Reveal delay={0.25} className="mt-6">
+              <p className="text-2xs font-semibold uppercase tracking-eyebrow text-brand-700">Admission documents</p>
+              <ul className="mt-4 space-y-3">
+                {ADMISSION_DOCS.map((doc) => (
+                  <li key={doc.href}>
+                    <a
+                      href={doc.href}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="card group flex items-center gap-3 p-4 text-sm font-medium text-brand-900 transition-colors hover:text-brand-600"
+                    >
+                      <FileDown className="h-4 w-4 shrink-0 text-gold-600" aria-hidden="true" />
+                      {doc.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </Reveal>
           </div>
 

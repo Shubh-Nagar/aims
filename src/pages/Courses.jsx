@@ -1,8 +1,7 @@
 import {
   coursesIntro,
   sanctionedIntake,
-  pgCourses,
-  pgCoursesSecondary,
+  pgCoursesLatest,
   superSpeciality,
   permissionLetters,
 } from '@/data/courses'
@@ -21,7 +20,7 @@ const galleryImages = [
 ]
 
 export default function Courses() {
-  const tables = [sanctionedIntake, pgCourses, pgCoursesSecondary, superSpeciality]
+  const tables = [sanctionedIntake, pgCoursesLatest, superSpeciality]
 
   return (
     <>

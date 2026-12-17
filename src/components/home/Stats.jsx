@@ -17,7 +17,7 @@ import DotWave from '@/components/ui/DotWave'
 
 /* A shallow gauge sweep that draws itself as the counter climbs, so the
    number and its arc arrive together. Sized in the viewBox rather than a
-   circle around the number, because "27.378 acres" will never fit in a ring. */
+   circle around the number, because "45+ acres" will never fit in a ring. */
 const ARC = 'M8 48 A 150 150 0 0 1 192 48'
 
 function StatArc() {

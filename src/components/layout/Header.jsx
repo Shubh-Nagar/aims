@@ -127,9 +127,9 @@ export default function Header() {
               Admissions open for the 2026-27 session
             </p>
             <div className="flex items-center gap-6">
-              <a href={site.phoneHref} className="flex items-center gap-2 transition-colors hover:text-gold-300">
+              <a href={site.headerPhoneHref} className="flex items-center gap-2 transition-colors hover:text-gold-300">
                 <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-                {site.phone}
+                {site.headerPhone}
               </a>
               <a href={`mailto:${site.email}`} className="flex items-center gap-2 transition-colors hover:text-gold-300">
                 <Mail className="h-3.5 w-3.5" aria-hidden="true" />

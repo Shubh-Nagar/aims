@@ -3,6 +3,7 @@ import { Search } from 'lucide-react'
 import { publications, publicationDepartments } from '@/data/publications'
 import Seo from '@/components/ui/Seo'
 import PageHero from '@/components/ui/PageHero'
+import { FileDown } from 'lucide-react'
 import Reveal from '@/components/ui/Reveal'
 import Counter from '@/components/ui/Counter'
 import DataTable from '@/components/ui/DataTable'
@@ -18,6 +19,16 @@ const STATS = [
 
 const field =
   'w-full rounded-xl border border-line bg-surface pl-10 pr-4 py-3 text-sm text-ink transition-colors duration-200 placeholder:text-muted/70 focus:border-brand-500'
+
+const PUBLICATION_PDFS = [
+  { label: 'Research and Publication (all departments)', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2026/08/Publications.pdf' },
+  { label: 'Biochemistry', href: '/documents/publications/Biochemistry-Publication.pdf' },
+  { label: 'Pharmacology', href: '/documents/publications/Pharmacology-Publication.pdf' },
+  { label: 'Pathology', href: '/documents/publications/Pathology-Publication.pdf' },
+  { label: 'Microbiology', href: '/documents/publications/Microbiology-Publication.pdf' },
+  { label: 'Physiology', href: '/documents/publications/Physiology-Publication.pdf' },
+  { label: 'PSM (Community Medicine)', href: '/documents/publications/PSM-Publication.pdf' },
+]
 
 export default function Publications() {
   const [query, setQuery] = useState('')
@@ -59,6 +70,26 @@ export default function Publications() {
               </Reveal>
             ))}
           </dl>
+
+          {/* Department-wise records, as linked from the live publications page. */}
+          <Reveal className="mt-10">
+            <p className="text-2xs font-semibold uppercase tracking-eyebrow text-gold-700">Download publication records</p>
+            <ul className="mt-4 flex flex-wrap gap-2.5">
+              {PUBLICATION_PDFS.map((doc) => (
+                <li key={doc.href}>
+                  <a
+                    href={doc.href}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="group inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5 text-xs font-medium text-brand-900 transition-all duration-300 hover:border-gold-400 hover:bg-gold-100"
+                  >
+                    <FileDown className="h-3.5 w-3.5 text-muted transition-colors group-hover:text-gold-600" aria-hidden="true" />
+                    {doc.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
         </div>
       </section>
 

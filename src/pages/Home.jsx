@@ -24,7 +24,7 @@ export default function Home() {
     <>
       <Seo
         title="Amaltas Institute of Medical Sciences, Dewas | MBBS, MD/MS & Paramedical"
-        description="A 27.378-acre medical campus in Dewas, Madhya Pradesh offering MBBS, postgraduate, super-speciality, nursing and paramedical programmes with clinical training at Amaltas Hospital."
+        description="A 45+ acre medical campus in Dewas, Madhya Pradesh offering MBBS, postgraduate, super-speciality, nursing and paramedical programmes with clinical training at Amaltas Hospital."
       />
       <Hero />
       <EnquiryPopup />
@@ -45,12 +45,12 @@ export default function Home() {
         <CampusMoments />
         <CourseHighlights />
         <Departments />
+        <Leadership />
         <CampusEvents />
         {/* <Facilities /> */}
         {/* <StudentLife /> */}
         {testimonialsPublished && <Testimonials />}
         {/* <CampusQuote /> */}
-        <Leadership />
         {/* How to apply now has its own page: /how-to-apply */}
         {/* <HowToApply /> */}
         {/* Awards & accreditation — the recognition logos now sit in the Hero */}

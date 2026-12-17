@@ -42,13 +42,15 @@ export default function News({ title, lede, breadcrumb, image, only, path, downl
       <section className="section">
         <div className="container">
           {downloadPdf && (
-            <div className="mb-10">
-              <Button href={downloadPdf.href} download variant="outline" arrow={false}>
-                <span className="inline-flex items-center gap-2">
-                  <FileDown className="h-4 w-4" aria-hidden="true" />
-                  {downloadPdf.label}
-                </span>
-              </Button>
+            <div className="mb-10 flex flex-wrap gap-3">
+              {(Array.isArray(downloadPdf) ? downloadPdf : [downloadPdf]).map((doc) => (
+                <Button key={doc.href} href={doc.href} download variant="outline" arrow={false}>
+                  <span className="inline-flex items-center gap-2">
+                    <FileDown className="h-4 w-4" aria-hidden="true" />
+                    {doc.label}
+                  </span>
+                </Button>
+              ))}
             </div>
           )}
 

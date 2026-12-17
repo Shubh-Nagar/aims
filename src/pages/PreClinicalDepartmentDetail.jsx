@@ -6,6 +6,7 @@ import {
   Bone,
   Droplet,
   FlaskConical,
+  HeartHandshake,
   Landmark,
   Microscope,
   PawPrint,
@@ -14,7 +15,7 @@ import {
   Stethoscope,
   Waves,
 } from 'lucide-react'
-import { preClinicalDepartments } from '@/data/departments'
+import { departmentGroups } from '@/data/departments'
 import Seo from '@/components/ui/Seo'
 import PageHero from '@/components/ui/PageHero'
 import Reveal from '@/components/ui/Reveal'
@@ -24,6 +25,7 @@ import Vitals from '@/components/ui/Vitals'
 // Purely decorative — matched by keyword against the (known, verbatim)
 // block titles from src/data/departments.js.
 const ICON_RULES = [
+  [/village|outreach/i, HeartHandshake],
   [/demonstration/i, Presentation],
   [/dissection/i, Bone],
   [/cadaver/i, Snowflake],
@@ -75,9 +77,11 @@ function FacilityCard({ block, index }) {
   )
 }
 
-export default function PreClinicalDepartmentDetail() {
+/** Detail page for the pre-clinical and para-clinical groups; `basePath` picks which. */
+export default function PreClinicalDepartmentDetail({ basePath }) {
   const { slug } = useParams()
-  const department = preClinicalDepartments.find((entry) => entry.id === slug)
+  const group = departmentGroups.find((entry) => entry.path === basePath)
+  const department = group.departments.find((entry) => entry.id === slug)
   if (!department) return <Navigate to="/404" replace />
 
   return (
@@ -85,12 +89,12 @@ export default function PreClinicalDepartmentDetail() {
       <Seo
         title={`${department.name} | Amaltas Institute of Medical Sciences`}
         description={department.summary}
-        path={`/pre-clinical-departments/${slug}`}
+        path={`${basePath}/${slug}`}
       />
       <PageHero
         title={department.name}
         lede={department.summary}
-        breadcrumb="Pre-Clinical Departments"
+        breadcrumb={`${group.label} Departments`}
         image="/images/campus/labs.jpg"
       />
 
@@ -98,11 +102,11 @@ export default function PreClinicalDepartmentDetail() {
         <div className="container">
           <Reveal>
             <Link
-              to="/pre-clinical-departments"
+              to={basePath}
               className="group inline-flex items-center gap-2 text-sm font-medium text-brand-800 transition-colors hover:text-gold-700"
             >
               <ArrowLeft className="h-4 w-4 transition-transform duration-300 ease-smooth group-hover:-translate-x-0.5" aria-hidden="true" />
-              All pre-clinical departments
+              All {group.label.toLowerCase()} departments
             </Link>
           </Reveal>
 

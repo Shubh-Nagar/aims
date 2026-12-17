@@ -157,9 +157,9 @@ export default function MobileNav({ open, onClose }) {
                 Apply now
               </Button>
               <div className="flex flex-col gap-2 text-sm text-muted">
-                <a href={site.phoneHref} className="flex items-center gap-2 hover:text-brand-700">
+                <a href={site.headerPhoneHref} className="flex items-center gap-2 hover:text-brand-700">
                   <Phone className="h-4 w-4" aria-hidden="true" />
-                  {site.phone}
+                  {site.headerPhone}
                 </a>
                 <a href={`mailto:${site.email}`} className="flex items-center gap-2 hover:text-brand-700">
                   <Mail className="h-4 w-4" aria-hidden="true" />

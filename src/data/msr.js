@@ -90,8 +90,11 @@ export const msrDisclosures = [
     details:
       'Details of the sanctioned intake capacity of various courses UG as well as PGs by the MCI. (with the scan copies of permission letter)',
     status: [
+      { label: 'NMC UG Permission — AY 2026-27', href: '/documents/courses/NMC-UG-Permission-2026-27.pdf' },
       { label: 'Letter of Permission — UG', href: '/documents/LOP%20UG.pdf' },
-      { label: 'Letter of Permission — PG', href: '/documents/LOP%20PG%20merged.pdf' },
+      { label: 'Letter of Permission — PG 01', href: '/documents/courses/LOP-PG-01.pdf' },
+      { label: 'Letter of Permission — PG 02', href: '/documents/courses/LOP-PG-02.pdf' },
+      { label: 'Letter of Permission — PG 03', href: '/documents/courses/LOP-PG-03.pdf' },
     ],
   },
   {
@@ -113,14 +116,17 @@ export const msrDisclosures = [
     no: 14,
     details: 'Detailed status of recognition of all the courses (with the scan copies of permission letter)',
     status: [
+      { label: 'NMC UG Permission — AY 2026-27', href: '/documents/courses/NMC-UG-Permission-2026-27.pdf' },
       { label: 'Letter of Permission — UG', href: '/documents/LOP%20UG.pdf' },
-      { label: 'Letter of Permission — PG', href: '/documents/LOP%20PG%20merged.pdf' },
+      { label: 'Letter of Permission — PG 01', href: '/documents/courses/LOP-PG-01.pdf' },
+      { label: 'Letter of Permission — PG 02', href: '/documents/courses/LOP-PG-02.pdf' },
+      { label: 'Letter of Permission — PG 03', href: '/documents/courses/LOP-PG-03.pdf' },
     ],
   },
   {
     no: 15,
     details: 'Details of fees for MBBS and MD, MS Courses',
-    status: [{ label: 'Fee Structure', href: '/documents/Amaltas%20Fees.pdf' }],
+    status: [{ label: 'Fees of MBBS, PG & Speciality Courses', href: '/documents/fees/Fees-Letter-MBBS-PG-Speciality-2026.pdf' }],
   },
   {
     no: 16,
@@ -143,10 +149,10 @@ export const msrDisclosures = [
     no: 18,
     details: 'License and Certificates with permissions.',
     status: [
-      { label: 'Certificate of CMHO', href: '/documents/CMHO.jpeg' },
-      { label: 'Certification of ISO', href: '/documents/ISO.jpeg' },
-      { label: 'Certificate of NABH Accreditation', href: '/documents/NABH.jpeg' },
-      { label: 'Certificate of NABL Accreditation', href: '/documents/NABL.jpeg' },
+      { label: 'Certificate of CMHO', href: '/documents/certificates/CMHO-Certificate.pdf' },
+      { label: 'Certification of ISO', href: '/documents/certificates/ISO-9001-Certificate.pdf' },
+      { label: 'Certificate of NABH Accreditation', href: '/documents/certificates/NABH-Certificate-2025.pdf' },
+      { label: 'Certificate of NABL Accreditation', href: '/documents/certificates/NABL-Certificate-MC-5580.pdf' },
     ],
   },
   {

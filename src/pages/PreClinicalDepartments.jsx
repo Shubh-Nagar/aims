@@ -1,23 +1,10 @@
-import { Link } from 'react-router-dom'
-import { Beaker, Bone, FlaskConical, Presentation } from 'lucide-react'
+import { Presentation } from 'lucide-react'
 import { lectureTheatres, preClinicalDepartments } from '@/data/departments'
 import Seo from '@/components/ui/Seo'
 import PageHero from '@/components/ui/PageHero'
 import Reveal from '@/components/ui/Reveal'
-
-// Purely decorative pairing — the department names and summaries are the
-// verbatim data from src/data/departments.js.
-const ICONS = {
-  anatomy: Bone,
-  physiology: Beaker,
-  biochemistry: FlaskConical,
-}
-
-const TINTS = [
-  { bg: 'bg-brand-50', icon: 'text-brand-600', ghost: 'text-brand-600/10' },
-  { bg: 'bg-gold-100', icon: 'text-gold-700', ghost: 'text-gold-600/15' },
-  { bg: 'bg-brand-100', icon: 'text-brand-700', ghost: 'text-brand-700/10' },
-]
+import DepartmentGrid from '@/components/ui/DepartmentGrid'
+import DepartmentTabs from '@/components/ui/DepartmentTabs'
 
 export default function PreClinicalDepartments() {
   return (
@@ -36,7 +23,8 @@ export default function PreClinicalDepartments() {
 
       <section className="section-tight">
         <div className="container">
-          <Reveal className="flex flex-col gap-6 rounded-2xl bg-surface p-7 ring-1 ring-line sm:flex-row sm:items-center">
+          <DepartmentTabs />
+          <Reveal className="mt-8 flex flex-col gap-6 rounded-2xl bg-surface p-7 ring-1 ring-line sm:flex-row sm:items-center">
             <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
               <Presentation className="h-5 w-5" aria-hidden="true" />
             </span>
@@ -60,32 +48,7 @@ export default function PreClinicalDepartments() {
 
       <section className="pb-16 pt-4 md:pb-24">
         <div className="container">
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {preClinicalDepartments.map((department, i) => {
-              const Icon = ICONS[department.id] ?? FlaskConical
-              const tint = TINTS[i % TINTS.length]
-              return (
-                <Reveal as="li" key={department.id} delay={(i % 6) * 0.05}>
-                  <Link
-                    to={`/pre-clinical-departments/${department.id}`}
-                    className={`group relative flex h-full flex-col overflow-hidden rounded-2xl p-6 transition-all duration-500 ease-smooth hover:-translate-y-1 ${tint.bg}`}
-                  >
-                    <Icon
-                      className={`absolute -bottom-3 -right-3 h-24 w-24 transition-transform duration-500 ease-smooth group-hover:scale-110 ${tint.ghost}`}
-                      aria-hidden="true"
-                    />
-                    <span className={`relative grid h-11 w-11 place-items-center rounded-xl bg-white/70 ${tint.icon}`}>
-                      <Icon className="h-5 w-5" aria-hidden="true" />
-                    </span>
-                    <h3 className="relative mt-5 text-base font-semibold leading-snug text-brand-900">
-                      {department.name}
-                    </h3>
-                    <p className="relative mt-2 text-sm leading-relaxed text-muted">{department.summary}</p>
-                  </Link>
-                </Reveal>
-              )
-            })}
-          </ul>
+          <DepartmentGrid departments={preClinicalDepartments} basePath="/pre-clinical-departments" />
         </div>
       </section>
     </>

@@ -49,7 +49,7 @@ export default function Facilities() {
           eyebrow="Facilities"
           title={
             <>
-              Life on <span className="text-muted">a 27.378-acre campus</span>
+              Life on <span className="text-muted">a 45+ acre campus</span>
             </>
           }
           lede="A modern residential campus designed to support learning, rest and everything between."

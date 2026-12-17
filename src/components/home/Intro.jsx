@@ -55,14 +55,15 @@ export default function Intro() {
             Medical education <span className="text-muted">built around a working hospital</span>
           </Reveal>
           <Reveal as="p" delay={0.1} className="prose-aims mt-6">
-            <strong>Amaltas Institute of Medical Sciences, supported by the Amaltas Educational Welfare Society,</strong>{' '}
-            aims at providing the undergraduate course for Bachelor of Medicine and Bachelor of Surgery
-            (M.B.B.S) with all academic facilities as per Medical Council of India.
+            <strong>Amaltas Institute of Medical Sciences, created by the Amaltas Educational Welfare Society,</strong>{' '}
+            aims at providing UG (MBBS), PG (MD / MS) across 21 courses, and Superspeciality (DM / MCh)
+            programmes.
           </Reveal>
           <Reveal as="p" delay={0.15} className="prose-aims mt-4">
             The institute equips you to excel in your medical career through a comprehensive, hands-on
-            educational experience. Our 27.378-acre campus, modern facilities and distinguished faculty
-            provide an environment for learning, networking and practical training.
+            educational experience. Our 45+ acre campus is spread across a lush green, sustainable
+            environment, with modern facilities and distinguished faculty providing a setting for
+            learning, networking and practical training.
           </Reveal>
 
           <Reveal delay={0.2} className="mt-8">
@@ -144,13 +145,6 @@ export default function Intro() {
                 {muted ? 'Click to enable sound' : 'Sound on'}
               </button>
             </div>
-          </div>
-          <div className="mt-6 rounded-2xl bg-brand-100 p-6">
-            <p className="text-2xs font-semibold uppercase tracking-eyebrow text-gold-700">Our mission</p>
-            <p className="mt-3 text-[15px] leading-relaxed text-brand-800">
-              Amaltas Hospital aims at serving the society by providing the best possible medical treatment
-              delivered most efficiently in the shortest possible time.
-            </p>
           </div>
         </Reveal>
       </div>

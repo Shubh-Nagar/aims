@@ -156,10 +156,10 @@ it stays quiet.
 Content was taken from the live site. Where the current pages publish full copy
 it has been migrated verbatim:
 
-- Homepage — hero, welcome text, mission, statistics (302 seats / 100% placement
+- Homepage — hero, welcome text, mission, statistics (418 seats / 100% placement
   percentile / 537 teachers), leadership block, how-to-apply, student life,
   anti-ragging helplines, accreditations.
-- **Courses** — every intake table exactly as published: MBBS 250, MD/MS 134,
+- **Courses** — every intake table exactly as published: MBBS 250, MD/MS 158,
   super-speciality 10, the two PG schedules, nursing, paramedical.
 - **Clinical Departments** — all eleven departments with their services,
   equipment lists and scheme tables.

@@ -41,13 +41,13 @@ const reasons = [
   },
   {
     icon: Trees,
-    title: 'A 27.378-acre residential campus',
+    title: 'A 45+ acre residential campus',
     note: 'Room to learn, live and grow',
   },
   {
     icon: GraduationCap,
     title: 'UG, PG and paramedical pathways',
-    note: '302 seats across the programmes',
+    note: '418 seats across MBBS, MD / MS and DM / MCh',
   },
   {
     icon: Microscope,

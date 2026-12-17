@@ -1,6 +1,6 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
-import { clinicalDepartments } from '@/data/departments'
+import { clinicalDepartments, hospitalServices } from '@/data/departments'
 import Seo from '@/components/ui/Seo'
 import PageHero from '@/components/ui/PageHero'
 import DataTable from '@/components/ui/DataTable'
@@ -34,7 +34,7 @@ function Block({ block }) {
 
 export default function ClinicalDepartmentDetail() {
   const { slug } = useParams()
-  const department = clinicalDepartments.find((entry) => entry.id === slug)
+  const department = [...clinicalDepartments, ...hospitalServices].find((entry) => entry.id === slug)
   if (!department) return <Navigate to="/404" replace />
 
   return (
@@ -59,7 +59,7 @@ export default function ClinicalDepartmentDetail() {
               className="group inline-flex items-center gap-2 text-sm font-medium text-brand-800 transition-colors hover:text-gold-700"
             >
               <ArrowLeft className="h-4 w-4 transition-transform duration-300 ease-smooth group-hover:-translate-x-0.5" aria-hidden="true" />
-              All departments
+              All clinical departments
             </Link>
 
             <div className="mt-10 space-y-7">
