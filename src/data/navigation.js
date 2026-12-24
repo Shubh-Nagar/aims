@@ -40,7 +40,6 @@ export const navigation = [
       { label: 'Pre-Clinical Departments', to: '/pre-clinical-departments' },
       { label: 'Para-Clinical Departments', to: '/para-clinical-departments' },
       { label: 'Clinical Departments', to: '/clinical-departments' },
-      { label: 'Built Up Area', to: '/built-up-area' },
       { label: 'College Layout', to: '/college-layout' },
       { label: 'Library & Photography', to: '/library-photography' },
       { label: 'Residential Facilities', to: '/residential-facilities' },

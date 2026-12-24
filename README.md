@@ -170,7 +170,7 @@ that a fetch does not return. Rather than invent replacement text, those routes
 build and style correctly but render an explicit **"content migration pending"**
 notice with a link to the live page:
 
-`quality-policy` · `academic-and-hospital-facilities` · `built-up-area` ·
+`quality-policy` · `academic-and-hospital-facilities` ·
 `pre-clinical-departments` · `college-layout` · `library-photography` ·
 `residential-facilities` · `students` · `teaching-schedule` · `publications` ·
 `fees` · `committees` · `citizen-charter` · `bmw-west-annual-report` ·

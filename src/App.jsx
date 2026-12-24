@@ -35,7 +35,6 @@ const CONTENT_SLUGS = [
   'details-of-institution',
   'quality-policy',
   'academic-and-hospital-facilities',
-  'built-up-area',
   'college-layout',
   'library-photography',
   'residential-facilities',

@@ -19,19 +19,6 @@ export const gallerySections = [
     ],
   },
   {
-    id: 'white-coat',
-    title: 'White Coat Ceremony',
-    blurb: "New students receive their first white coats, the first step into the profession.",
-    photos: [
-      { src: '/images/gallery/white-coat/white-coat-01.webp', thumb: '/images/gallery/white-coat/white-coat-01-thumb.webp', w: 1600, h: 1066, alt: "New students in white coats on stage at the White Coat Ceremony" },
-      { src: '/images/gallery/white-coat/white-coat-02.webp', thumb: '/images/gallery/white-coat/white-coat-02-thumb.webp', w: 1600, h: 1066, alt: "Faculty and students at the White Coat Ceremony" },
-      { src: '/images/gallery/white-coat/white-coat-03.webp', thumb: '/images/gallery/white-coat/white-coat-03-thumb.webp', w: 1600, h: 1066, alt: "The batch on stage at the White Coat Ceremony" },
-      { src: '/images/gallery/white-coat/white-coat-04.webp', thumb: '/images/gallery/white-coat/white-coat-04-thumb.webp', w: 1600, h: 1066, alt: "Students line up in their first white coats" },
-      { src: '/images/gallery/white-coat/white-coat-05.webp', thumb: '/images/gallery/white-coat/white-coat-05-thumb.webp', w: 1600, h: 1066, alt: "A row of new white coats at the ceremony" },
-      { src: '/images/gallery/white-coat/white-coat-06.webp', thumb: '/images/gallery/white-coat/white-coat-06-thumb.webp', w: 1600, h: 1066, alt: "Students and faculty in the auditorium for the White Coat Ceremony" },
-    ],
-  },
-  {
     id: 'oath',
     title: 'Oath Ceremony',
     blurb: "Students pledge to serve their patients with integrity.",

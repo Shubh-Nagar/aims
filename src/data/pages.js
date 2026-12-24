@@ -321,60 +321,6 @@ export const contentPages = {
     ],
   },
 
-  'built-up-area': {
-    title: 'Built Up Area',
-    breadcrumb: 'Infrastructure',
-    heroImage: '/images/campus/walkway.jpg', // the built blocks themselves
-    lede: 'Over one lakh square metres of constructed facility across hospital, college, hostels and residences.',
-    blocks: [
-      {
-        type: 'stats',
-        stats: [
-          {
-            label: 'Total built-up area',
-            value: 107590.78,
-            decimals: 2,
-            suffix: ' m²',
-            note: 'Across all campus buildings',
-          },
-          { label: 'Hospital building', value: 56269.3, decimals: 2, suffix: ' m²', note: '52% of the total' },
-          {
-            label: 'Medical college',
-            value: 27267.36,
-            decimals: 2,
-            suffix: ' m²',
-            note: 'Teaching and academic blocks',
-          },
-          { label: 'Hostels', value: 19435.13, decimals: 2, suffix: ' m²', note: 'Boys, girls and nurses' },
-        ],
-      },
-      {
-        type: 'meters',
-        heading: 'Infrastructure Breakdown',
-        navLabel: 'Breakdown',
-        eyebrow: 'Area in square metres',
-        decimals: 2,
-        suffix: ' m²',
-        total: { label: 'Total', value: '107,590.78 m²' },
-        items: [
-          { label: 'Hospital building', value: 56269.3 },
-          { label: 'Medical college building', value: 27267.36 },
-          { label: 'Boys hostel area', value: 8675.04 },
-          { label: 'Girls hostel area', value: 8666.04 },
-          { label: 'Residential area for faculty', value: 3650.59 },
-          { label: 'Nurses hostel area', value: 2094.05 },
-          { label: 'Medical Superintendent’s residential bungalow', value: 484.2 },
-          { label: 'Dean’s residential bungalow', value: 484.2 },
-        ],
-      },
-      {
-        type: 'quote',
-        quote:
-          'The above are well equipped with state of the art facilities catering to efficient working of professionals and comfort of residents.',
-      },
-    ],
-  },
-
   'college-layout': {
     title: 'College Layout',
     breadcrumb: 'Infrastructure',

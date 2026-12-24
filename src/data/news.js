@@ -411,7 +411,8 @@ export const news = [
       '\n' +
       'नई जिम्मेदारियों, नए सपनों और चिकित्सा के पवित्र सफर की शुरुआत।',
     image: '/images/news/white-coat.jpg',
-    gallery: ['/images/news/gallery/white-coat-ceremony-2025__1.jpg', '/images/news/gallery/white-coat-ceremony-2025__2.jpg', '/images/news/gallery/white-coat-ceremony-2025__3.jpg', '/images/news/gallery/white-coat-ceremony-2025__4.jpg', '/images/news/gallery/white-coat-ceremony-2025__5.jpg', '/images/news/gallery/white-coat-ceremony-2025__6.jpg'],
+    // Shown only here (homepage Events + event page), not on /gallery.
+    gallery: ['/images/gallery/white-coat/white-coat-01.webp', '/images/gallery/white-coat/white-coat-02.webp', '/images/gallery/white-coat/white-coat-03.webp', '/images/gallery/white-coat/white-coat-04.webp', '/images/gallery/white-coat/white-coat-05.webp', '/images/gallery/white-coat/white-coat-06.webp'],
   },
   {
     slug: 'vande-mataram-150-years',
