@@ -51,7 +51,7 @@ export const testimonials = [
   {
     id: 't6',
     name: 'Student Name',
-    role: 'Paramedical, Batch 2025',
+    role: 'MBBS, Batch 2025',
     image: '/images/testimonials/placeholder-6.jpg',
     quote:
       'Replace this with a real quote. At least five to six entries keep the carousel feeling full as it cycles.',

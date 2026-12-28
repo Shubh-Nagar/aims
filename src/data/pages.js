@@ -1000,7 +1000,6 @@ export const contentPages = {
           { label: '1st Renewal Letter', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/MCI-Renewal-permission.pdf' },
           { label: 'Affiliation MPMSU', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Affiliation-MPMSU.pdf' },
           { label: 'Permission for MBBS', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-1.pdf' },
-          { label: 'Permission for Paramedical Courses', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-2.pdf' },
           { label: 'Permission for B.Sc. Nursing', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-3.pdf' },
           { label: 'Permission for M.Sc. Nursing', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-4.pdf' },
           { label: 'MCI Permission 4th Renewal, 5th Batch 2020-21', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/MCI-Permission-4th-Renewal-5th-Batch-2020-21.pdf' },

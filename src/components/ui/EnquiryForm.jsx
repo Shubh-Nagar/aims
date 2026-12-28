@@ -9,7 +9,6 @@ export const COURSE_OPTIONS = [
   'M.B.B.S.',
   'B.Sc. Nursing',
   'M.Sc. Nursing',
-  'Paramedical Courses',
   'P.G. Courses',
   'B.H.M.S.',
   'B.Pharm',
@@ -42,12 +41,28 @@ function Row({ i, animate, children, className = '' }) {
  * `compact` drops the optional message so the form fits a modal; `animated`
  * staggers the fields in (used by the popup).
  *
- * Submissions are POSTed to FormSubmit (formsubmit.co), which emails them to
- * the admissions inbox in `site.email`. The first submission makes FormSubmit
+ * On submit the enquiry opens in WhatsApp, pre-filled and addressed to
+ * `site.whatsapp`; the visitor taps Send there. (A static site cannot send a
+ * WhatsApp message on its own: that needs the WhatsApp Business API and a
+ * server.) A backup copy is also POSTed to FormSubmit (formsubmit.co), which
+ * emails it to `site.email`. The first submission makes FormSubmit
  * send an activation link to that inbox; nothing is delivered until someone
  * clicks it. `_honey` is FormSubmit's spam trap — real visitors never see it.
  */
 const FORM_ENDPOINT = `https://formsubmit.co/ajax/${site.email}`
+
+/** wa.me link that opens a chat with the admissions number, text pre-filled. */
+export function whatsappLink(clean, compact) {
+  const lines = [
+    'Admission enquiry (amaltasmedicalcollege.in)',
+    `Name: ${clean.name}`,
+    `Phone: +91 ${clean.phone}`,
+    `Email: ${clean.email.toLowerCase()}`,
+    `Course: ${clean.course}`,
+  ]
+  if (!compact && clean.message) lines.push(`Message: ${clean.message}`)
+  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`
+}
 
 const MESSAGE_MAX = 500
 const EMPTY = { name: '', phone: '', email: '', course: '', message: '' }
@@ -105,8 +120,9 @@ function FieldError({ id, message }) {
 }
 
 export default function EnquiryForm({ idPrefix = 'enquiry', compact = false, animated = false, className = '' }) {
-  // 'idle' | 'sending' | 'sent' | 'error'
+  // 'idle' | 'sent'
   const [status, setStatus] = useState('idle')
+  const [waLink, setWaLink] = useState('')
   const [values, setValues] = useState(EMPTY)
   const [errors, setErrors] = useState({})
   const [touched, setTouched] = useState({})
@@ -146,7 +162,17 @@ export default function EnquiryForm({ idPrefix = 'enquiry', compact = false, ani
     }
 
     const clean = Object.fromEntries(Object.entries(values).map(([k, v]) => [k, v.trim()]))
-    setStatus('sending')
+    // Open WhatsApp first, inside the click itself, so popup blockers allow it.
+    const link = whatsappLink(clean, compact)
+    setWaLink(link)
+    window.open(link, '_blank', 'noopener')
+    setValues(EMPTY)
+    setErrors({})
+    setTouched({})
+    setStatus('sent')
+
+    // Backup copy by email; WhatsApp is the main channel, so a failure here
+    // is not shown to the visitor.
     try {
       const response = await fetch(FORM_ENDPOINT, {
         method: 'POST',
@@ -165,12 +191,8 @@ export default function EnquiryForm({ idPrefix = 'enquiry', compact = false, ani
       })
       const result = await response.json().catch(() => ({}))
       if (!response.ok || String(result.success) === 'false') throw new Error(result.message || 'Request failed')
-      setValues(EMPTY)
-      setErrors({})
-      setTouched({})
-      setStatus('sent')
     } catch {
-      setStatus('error')
+      // ignore: the WhatsApp message carries the enquiry
     }
   }
 
@@ -203,14 +225,19 @@ export default function EnquiryForm({ idPrefix = 'enquiry', compact = false, ani
           <Check className="h-4 w-4" aria-hidden="true" />
         </span>
         <div>
-          <p className="font-medium text-brand-900">Thank you, your enquiry has been sent</p>
+          <p className="font-medium text-brand-900">Almost done: tap Send in WhatsApp</p>
           <p className="prose-aims mt-1">
-            Our admissions team will contact you shortly. For anything urgent, call{' '}
-            <a href={site.phoneHref} className="font-medium text-brand-800 hover:text-gold-600">
-              {site.phone}
-            </a>
-            .
+            Your enquiry has opened in WhatsApp, addressed to our admissions team on {site.whatsappDisplay}. Tap Send
+            there and we will reply shortly.
           </p>
+          <a
+            href={waLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1ebe5b]"
+          >
+            WhatsApp didn’t open? Send it here
+          </a>
           <button
             type="button"
             onClick={() => setStatus('idle')}
@@ -293,27 +320,13 @@ export default function EnquiryForm({ idPrefix = 'enquiry', compact = false, ani
         </Row>
       )}
       <Row i={4} animate={stagger}>
-        {status === 'error' && (
-          <p role="alert" className="mb-3 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">
-            Sorry, your enquiry could not be sent. Please try again, or call{' '}
-            <a href={site.phoneHref} className="font-medium underline underline-offset-2">
-              {site.phone}
-            </a>{' '}
-            or email{' '}
-            <a href={`mailto:${site.email}`} className="font-medium underline underline-offset-2">
-              {site.email}
-            </a>
-            .
-          </p>
-        )}
         <Button
           as="button"
           type="submit"
           variant="gold"
-          className="w-full disabled:cursor-wait disabled:opacity-70"
-          disabled={status === 'sending'}
+          className="w-full"
         >
-          {status === 'sending' ? 'Sending…' : 'Send enquiry'}
+          Send enquiry on WhatsApp
         </Button>
       </Row>
     </form>

@@ -13,6 +13,13 @@ export const site = {
   headerPhone: '9977544111',
   headerPhoneHref: 'tel:+919977544111',
   email: 'medical@amaltasgroup.co.in',
+  // Admissions office contact, shown on /admission.
+  admissionPhone: '9977544111',
+  admissionPhoneHref: 'tel:+919977544111',
+  admissionEmail: 'admissionmanager@amaltasuniversity.in',
+  // Every enquiry form opens WhatsApp addressed to this number (country code, digits only).
+  whatsapp: '919977544111',
+  whatsappDisplay: '+91 99775 44111',
   mapsLink: 'https://maps.app.goo.gl/eAeYWQHuBTNvmDiK9',
   mapsEmbed:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.9818015611695!2d75.96934018885497!3d23.02444040000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396374403e555555%3A0xbb515b17db0c3f77!2sAmaltas%20Hospital%20Dewas%20%7C%20Hospital%20in%20Dewas!5e0!3m2!1sen!2sin!4v1720865798738!5m2!1sen!2sin',

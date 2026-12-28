@@ -46,7 +46,7 @@ const reasons = [
   },
   {
     icon: GraduationCap,
-    title: 'UG, PG and paramedical pathways',
+    title: 'UG, PG and super-speciality pathways',
     note: '418 seats across MBBS, MD / MS and DM / MCh',
   },
   {

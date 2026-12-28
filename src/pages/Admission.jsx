@@ -23,7 +23,7 @@ export default function Admission() {
     <>
       <Seo
         title="Admission | Amaltas Institute of Medical Sciences"
-        description="Admission enquiry for MBBS, PG, nursing and paramedical courses at Amaltas Institute of Medical Sciences, Dewas."
+        description="Admission enquiry for MBBS, PG and nursing courses at Amaltas Institute of Medical Sciences, Dewas."
         path="/admission"
       />
       <PageHero
@@ -62,11 +62,11 @@ export default function Admission() {
               </p>
               <p className="mt-3 text-sm text-muted">{site.address}</p>
               <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-                <a href={site.phoneHref} className="font-medium text-brand-800 hover:text-gold-600">
-                  {site.phone}
+                <a href={site.admissionPhoneHref} className="font-medium text-brand-800 hover:text-gold-600">
+                  {site.admissionPhone}
                 </a>
-                <a href={`mailto:${site.email}`} className="font-medium text-brand-800 hover:text-gold-600">
-                  {site.email}
+                <a href={`mailto:${site.admissionEmail}`} className="font-medium text-brand-800 hover:text-gold-600">
+                  {site.admissionEmail}
                 </a>
               </p>
             </Reveal>

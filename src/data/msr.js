@@ -22,15 +22,15 @@ export const msrDisclosures = [
     status: [
       { label: 'Teaching Faculty List', href: '/documents/Teaching-Faculty-list.pdf' },
       'Nursing Staff — Not yet published',
-      'Paramedical & Other Staff — Not yet published',
+      'Other Staff — Not yet published',
     ],
   },
   {
     no: 3,
     details: 'Details of the Affiliated University and its Vice-Chancellor and Registrars.',
     status: [
-      { label: 'Vice-Chancellor', href: '/vice-chancellor' },
-      { label: 'Registrar', href: '/registrar' },
+      'Vice-Chancellor — Dr. R. K. Singh',
+      'Registrar — Dr. Abhay Gupta',
     ],
   },
   {

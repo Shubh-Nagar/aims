@@ -54,10 +54,8 @@ const CONTENT_SLUGS = [
 const LEADERSHIP_SLUGS = [
   'founder-chairman',
   'chairmans-message',
-  'vice-chancellor',
   'dean',
   'medical-superintendent',
-  'registrar',
 ]
 
 function Fallback() {

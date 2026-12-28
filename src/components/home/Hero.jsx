@@ -252,7 +252,7 @@ export default function Hero() {
             <span className="flex-1">
               <span className="block text-sm font-semibold text-white">Admissions open 2026-27</span>
               <span className="mt-0.5 block text-xs leading-snug text-white/60">
-                Apply for MBBS, MD/MS and paramedical programmes
+                Apply for MBBS, MD/MS and nursing programmes
               </span>
             </span>
             <ArrowUpRight

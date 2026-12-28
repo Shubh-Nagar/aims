@@ -26,7 +26,7 @@ export default function Courses() {
     <>
       <Seo
         title="Courses | Amaltas Institute of Medical Sciences"
-        description="MBBS, MD/MS, DM/MCh, nursing and paramedical courses at AIMS Dewas with sanctioned intake capacity for every programme."
+        description="MBBS, MD/MS, DM/MCh and nursing courses at AIMS Dewas with sanctioned intake capacity for every programme."
         path="/courses"
       />
       <PageHero
@@ -82,7 +82,7 @@ export default function Courses() {
           </Reveal>
           <Reveal as="p" delay={0.05} className="prose-aims mt-5 max-w-3xl">
             We offer courses for students interested in different aspects of medical and healthcare
-            education. Whether you are pursuing a career as a doctor, nurse or paramedical technician, our
+            education. Whether you are pursuing a career as a doctor or a nurse, our
             programmes are tailored to equip you with the knowledge and skills required in your chosen field.
           </Reveal>
 

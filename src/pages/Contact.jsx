@@ -8,8 +8,8 @@ import Img from '@/components/ui/Img'
 
 const details = [
   { icon: MapPin, label: 'Campus', value: site.address, href: site.mapsLink, note: site.locality },
-  { icon: Phone, label: 'Telephone', value: site.phone, href: site.phoneHref },
-  { icon: Mail, label: 'Email', value: site.email, href: `mailto:${site.email}` },
+  { icon: Phone, label: 'Telephone', value: site.admissionPhone, href: site.admissionPhoneHref },
+  { icon: Mail, label: 'Email', value: site.admissionEmail, href: `mailto:${site.admissionEmail}` },
   { icon: Clock, label: 'Office hours', value: 'Monday to Saturday, 9:00 am - 5:00 pm' },
 ]
 

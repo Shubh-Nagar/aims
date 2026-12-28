@@ -10,8 +10,6 @@ export const navigation = [
       { label: "Chairman's Message", to: '/chairmans-message' },
       { label: 'Dean', to: '/dean' },
       { label: 'Medical Superintendent', to: '/medical-superintendent' },
-      { label: 'Registrar', to: '/registrar' },
-      { label: 'Vice-Chancellor', to: '/vice-chancellor' },
       { label: 'Teaching Faculty', href: '/documents/Teaching-Faculty-list.pdf', file: true },
       { label: 'Quality Policy', to: '/quality-policy' },
     ],

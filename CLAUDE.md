@@ -40,6 +40,6 @@ Choose the block that carries the *meaning*: `meters` where relative scale is th
 
 Static SPA (`dist/`) requiring an SPA fallback (serve `index.html` for unknown paths) at the host. Config for three targets is already checked in: `public/.htaccess` (Hostinger/Apache), `public/_redirects` (Netlify), `vercel.json` (Vercel).
 
-The admission enquiry form (`src/components/ui/EnquiryForm.jsx`, used on `/admission` and in the homepage popup) POSTs to FormSubmit (`formsubmit.co/ajax/<site.email>`), which emails `site.email`. FormSubmit only delivers after the activation link it emails on the first submission has been clicked.
+The admission enquiry form (`src/components/ui/EnquiryForm.jsx`, used on `/admission` and in the homepage popup) opens WhatsApp (`wa.me/<site.whatsapp>`) with the enquiry pre-filled; the visitor taps Send there. A static site cannot send WhatsApp messages itself (that would need the WhatsApp Business API plus a server). As a backup copy it also POSTs to FormSubmit (`formsubmit.co/ajax/<site.email>`), which emails `site.email`. FormSubmit only delivers after the activation link it emails on the first submission has been clicked.
 
 Known pre-go-live gaps (see `README.md` for the full list): social URLs in `src/data/site.js` are placeholders; no `sitemap.xml` yet.

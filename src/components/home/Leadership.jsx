@@ -9,6 +9,9 @@ import { zoomIn } from '@/lib/motion'
 // Centres a ragged final row (e.g. 5 cards = a full row of 3 then a
 // centred row of 2) the same way the reference layout does.
 function rowStartClass(i, total) {
+  // Four cards read better as two centred pairs (Founder Chairman + Chairman,
+  // then Dean + Medical Superintendent) than as three and a lone one.
+  if (total === 4) return i % 2 === 0 ? 'lg:col-start-2' : ''
   const remainder = total % 3
   if (remainder === 0) return ''
   const rowStart = total - remainder
