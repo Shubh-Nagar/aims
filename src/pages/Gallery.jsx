@@ -100,8 +100,8 @@ export default function Gallery() {
       <PageHero
         title="Gallery"
         lede={`Convocation, ceremonies, culture, sport and campus life: ${total} photographs from life at AIMS.`}
-        breadcrumb="Events"
-        image="/images/gallery/convocation/convocation-02.webp"
+        breadcrumb="Happenings"
+        image="/images/gallery/gallery-hero.jpg"
       />
 
       {/* Section jump bar — sticks under the site header and scrolls

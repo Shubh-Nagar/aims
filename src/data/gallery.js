@@ -8,9 +8,9 @@ export const gallerySections = [
     title: 'Convocation',
     blurb: "Aarohan 2026: graduates, their families and faculty mark the end of one journey and the start of the next.",
     photos: [
+      { src: '/images/gallery/convocation/convocation-03.webp', thumb: '/images/gallery/convocation/convocation-03-thumb.webp', w: 1600, h: 1066, alt: "Guests and faculty seated on stage at the convocation" },
       { src: '/images/gallery/convocation/convocation-01.webp', thumb: '/images/gallery/convocation/convocation-01-thumb.webp', w: 1600, h: 1066, alt: "Felicitation on stage at the Aarohan 2026 convocation" },
       { src: '/images/gallery/convocation/convocation-02.webp', thumb: '/images/gallery/convocation/convocation-02-thumb.webp', w: 1600, h: 1066, alt: "Dignitaries on the convocation stage" },
-      { src: '/images/gallery/convocation/convocation-03.webp', thumb: '/images/gallery/convocation/convocation-03-thumb.webp', w: 1600, h: 1066, alt: "Guests and faculty seated on stage at the convocation" },
       { src: '/images/gallery/convocation/convocation-04.webp', thumb: '/images/gallery/convocation/convocation-04-thumb.webp', w: 1600, h: 1066, alt: "Address from the dais at the convocation" },
       { src: '/images/gallery/convocation/convocation-05.webp', thumb: '/images/gallery/convocation/convocation-05-thumb.webp', w: 1600, h: 1066, alt: "A memento presented to a guest at the convocation" },
       { src: '/images/gallery/convocation/convocation-06.webp', thumb: '/images/gallery/convocation/convocation-06-thumb.webp', w: 1600, h: 1066, alt: "Graduates and guests on stage at the convocation" },

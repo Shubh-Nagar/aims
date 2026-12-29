@@ -139,7 +139,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.55, ease: EASE }}
             className="mt-7 max-w-xl text-base leading-relaxed text-white/85"
           >
-            Modern classrooms, cutting-edge labs and quiet study spaces across {site.heroKicker}, eight
+            Modern classrooms, cutting-edge technology lab and quiet study spaces across {site.heroKicker}, eight
             kilometres from Dewas — designed to support your learning through medical school and beyond.
           </motion.p>
 
@@ -252,7 +252,7 @@ export default function Hero() {
             <span className="flex-1">
               <span className="block text-sm font-semibold text-white">Admissions open 2026-27</span>
               <span className="mt-0.5 block text-xs leading-snug text-white/60">
-                Apply for MBBS, MD/MS and nursing programmes
+                Apply for MBBS, MD/MS and super-speciality programmes
               </span>
             </span>
             <ArrowUpRight

@@ -7,8 +7,6 @@ import Button from '@/components/ui/Button'
 
 export const COURSE_OPTIONS = [
   'M.B.B.S.',
-  'B.Sc. Nursing',
-  'M.Sc. Nursing',
   'P.G. Courses',
   'B.H.M.S.',
   'B.Pharm',

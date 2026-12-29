@@ -1,7 +1,7 @@
 // Intake figures exactly as published on amaltasmedicalcollege.in/courses
 export const coursesIntro = {
   title: 'Courses',
-  lede: 'AIMS offers a variety of medical courses, including NEET-required programmes and direct admissions for medical courses without NEET, such as B.Sc. Nursing.',
+  lede: 'AIMS offers a variety of medical courses, including undergraduate, postgraduate and super-speciality programmes.',
   headline: '630+',
   headlineLabel: 'In undergraduate and postgraduate courses',
   body: 'At AIMS, we offer a comprehensive and diverse range of courses across undergraduate and postgraduate fields. Each programme is designed to develop skilled healthcare professionals, combining high-quality education with practical training to meet the dynamic needs of the healthcare industry. Our commitment to excellence in medical education is evident in our curriculum, state-of-the-art facilities and experienced faculty.',

@@ -31,7 +31,7 @@ export default function AwardsAchievements() {
       <PageHero
         title="Awards & Achievements"
         lede="Certificates, accreditations and recognitions earned by Amaltas Institute of Medical Sciences."
-        breadcrumb="Events"
+        breadcrumb="Happenings"
         image="/images/awards/award-9.jpg"
       />
 

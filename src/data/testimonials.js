@@ -35,7 +35,7 @@ export const testimonials = [
   {
     id: 't4',
     name: 'Student Name',
-    role: 'B.Sc Nursing, Batch 2025',
+    role: 'MBBS, Batch 2025',
     image: '/images/testimonials/placeholder-4.jpg',
     quote:
       'Replace this with a real quote. These placeholders exist only to demonstrate the carousel — swap every field before publishing.',

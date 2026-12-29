@@ -23,7 +23,7 @@ export default function Admission() {
     <>
       <Seo
         title="Admission | Amaltas Institute of Medical Sciences"
-        description="Admission enquiry for MBBS, PG and nursing courses at Amaltas Institute of Medical Sciences, Dewas."
+        description="Admission enquiry for MBBS and PG courses at Amaltas Institute of Medical Sciences, Dewas."
         path="/admission"
       />
       <PageHero

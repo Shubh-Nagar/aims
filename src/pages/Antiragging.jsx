@@ -13,8 +13,22 @@ const posters = Array.from({ length: 5 }, (_, i) => ({
   alt: `Anti-ragging awareness poster ${i + 1}`,
 }))
 
+// Anti-Ragging Awareness programme, Amaltas University, Dewas.
+const awareness = [
+  {
+    src: '/images/antiragging/awareness-1.jpg',
+    alt: 'Chief guest Shri Puneet Gehlot, Superintendent of Police, Dewas, addressing the Anti-Ragging Awareness programme',
+  },
+  {
+    src: '/images/antiragging/awareness-2.jpg',
+    alt: 'Students in the auditorium at the Anti-Ragging Awareness programme',
+  },
+]
+
 export default function Antiragging() {
+  // { set: 'posters' | 'awareness', i } for the open photo, or null.
   const [active, setActive] = useState(null)
+  const lightboxItems = active?.set === 'awareness' ? awareness : posters
 
   return (
     <>
@@ -51,7 +65,7 @@ export default function Antiragging() {
 
             <Reveal delay={0.08} className="mt-10">
               <a
-                href="/documents/antiragging/Amended-Institutional-Anti-Ragging-Committee.pdf"
+                href="/documents/committees/Institutional-Anti-Ragging-Committee.pdf"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="card group flex items-center gap-3 p-5"
@@ -105,6 +119,41 @@ export default function Antiragging() {
         </div>
       </section>
 
+      <section className="section pb-0">
+        <div className="container">
+          <Reveal className="max-w-2xl">
+            <p className="eyebrow">Awareness programme</p>
+            <h2 className="mt-4 text-3xl md:text-[2.4rem]">Anti-Ragging Awareness</h2>
+            <p className="prose-aims mt-4 text-base">
+              Students attended an Anti-Ragging Awareness programme at Amaltas University, Dewas, with Hon’ble Chief
+              Guest Shri Puneet Gehlot, Superintendent of Police, Dewas.
+            </p>
+          </Reveal>
+
+          <ul className="mt-10 grid gap-4 md:grid-cols-2">
+            {awareness.map((photo, i) => (
+              <Reveal as="li" key={photo.src} delay={i * 0.06}>
+                <button
+                  type="button"
+                  onClick={() => setActive({ set: 'awareness', i })}
+                  className="card group block w-full overflow-hidden text-left"
+                  aria-label={`Open photo: ${photo.alt}`}
+                >
+                  <div className="card-media">
+                    <Img
+                      src={photo.src}
+                      alt={photo.alt}
+                      ratio="aspect-[3/2]"
+                      className="transition-transform duration-700 ease-smooth group-hover:scale-105"
+                    />
+                  </div>
+                </button>
+              </Reveal>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container">
           <Reveal className="max-w-2xl">
@@ -117,7 +166,7 @@ export default function Antiragging() {
               <Reveal as="li" key={poster.src} delay={(i % 3) * 0.06}>
                 <button
                   type="button"
-                  onClick={() => setActive(i)}
+                  onClick={() => setActive({ set: 'posters', i })}
                   className="card group block w-full overflow-hidden text-left"
                   aria-label={`Open ${poster.alt}`}
                 >
@@ -131,7 +180,12 @@ export default function Antiragging() {
         </div>
       </section>
 
-      <Lightbox items={posters} index={active} onClose={() => setActive(null)} onIndex={setActive} />
+      <Lightbox
+        items={lightboxItems}
+        index={active ? active.i : null}
+        onClose={() => setActive(null)}
+        onIndex={(next) => setActive((a) => ({ ...a, i: typeof next === 'function' ? next(a.i) : next }))}
+      />
     </>
   )
 }

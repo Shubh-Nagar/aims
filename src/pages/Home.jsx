@@ -23,8 +23,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Amaltas Institute of Medical Sciences, Dewas | MBBS, MD/MS & Nursing"
-        description="A 45+ acre medical campus in Dewas, Madhya Pradesh offering MBBS, postgraduate, super-speciality and nursing programmes with clinical training at Amaltas Hospital."
+        title="Amaltas Institute of Medical Sciences, Dewas | MBBS, MD/MS & Super Speciality"
+        description="A 45+ acre medical campus in Dewas, Madhya Pradesh offering MBBS, postgraduate and super-speciality programmes with clinical training at Amaltas Hospital."
       />
       <Hero />
       <EnquiryPopup />

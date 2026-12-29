@@ -39,7 +39,7 @@ export const navigation = [
       { label: 'Para-Clinical Departments', to: '/para-clinical-departments' },
       { label: 'Clinical Departments', to: '/clinical-departments' },
       { label: 'College Layout', to: '/college-layout' },
-      { label: 'Library & Photography', to: '/library-photography' },
+      { label: 'Library and Skill Lab', to: '/library-photography' },
       { label: 'Residential Facilities', to: '/residential-facilities' },
     ],
   },
@@ -48,7 +48,7 @@ export const navigation = [
     children: [{ label: 'Antiragging Measures', to: '/antiragging-measures' }],
   },
   {
-    label: 'Events',
+    label: 'Happenings',
     children: [
       { label: 'Activities / Events', to: '/events' },
       { label: 'CME, Conference & Academic Activities', to: '/cme-conference-academic-activities' },

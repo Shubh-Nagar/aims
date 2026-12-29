@@ -1,4 +1,6 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { useReducedMotion } from 'framer-motion'
 import { imgIn } from '@/lib/motion'
 import { news } from '@/data/news'
 import SectionHeading from '@/components/ui/SectionHeading'
@@ -14,12 +16,74 @@ export function formatDate(iso) {
   })
 }
 
+const SLIDE_MS = 1100
+
+/**
+ * While the card is hovered (or focused), its photo steps through the
+ * event's gallery; leaving the card returns it to the cover. The gallery
+ * images are only mounted once someone hovers, so a listing of dozens of
+ * cards still loads just the covers.
+ */
+function useHoverSlides(item) {
+  const reduced = useReducedMotion()
+  const photos = [item.image, ...(item.gallery ?? [])].filter((src, i, all) => src && all.indexOf(src) === i)
+  const [active, setActive] = useState(false)
+  const [index, setIndex] = useState(0)
+  const playing = active && !reduced && photos.length > 1
+
+  useEffect(() => {
+    if (!playing) return undefined
+    const id = setInterval(() => setIndex((i) => (i + 1) % photos.length), SLIDE_MS)
+    return () => clearInterval(id)
+  }, [playing, photos.length])
+
+  const start = () => setActive(true)
+  const stop = () => {
+    setActive(false)
+    setIndex(0)
+  }
+  return { photos, index, playing, start, stop }
+}
+
 export function NewsCard({ item, delay = 0, reveal = true }) {
   const href = `/events/${item.slug}`
+  const slides = useHoverSlides(item)
   const card = (
-    <article className="card group flex h-full flex-col overflow-hidden">
-      <Link to={href} className="card-media">
+    <article
+      className="card group flex h-full flex-col overflow-hidden"
+      onMouseEnter={slides.start}
+      onMouseLeave={slides.stop}
+      onFocus={slides.start}
+      onBlur={slides.stop}
+    >
+      <Link to={href} className="card-media relative block">
         <Img src={item.image} alt={item.title} ratio="aspect-[16/10]" />
+        {slides.playing && (
+          <>
+            {slides.photos.slice(1).map((src, k) => (
+              <img
+                key={src}
+                src={src}
+                alt=""
+                aria-hidden="true"
+                decoding="async"
+                className={`!absolute inset-0 !transition-opacity !duration-500 ${
+                  slides.index === k + 1 ? 'opacity-100' : 'opacity-0'
+                }`}
+              />
+            ))}
+            <span className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center gap-1 bg-gradient-to-t from-black/45 to-transparent px-3 pb-2.5 pt-6">
+              {slides.photos.map((src, k) => (
+                <span
+                  key={src}
+                  className={`h-1 rounded-full transition-all duration-300 ${
+                    slides.index === k ? 'w-4 bg-gold-400' : 'w-1.5 bg-white/70'
+                  }`}
+                />
+              ))}
+            </span>
+          </>
+        )}
       </Link>
       <div className="flex flex-1 flex-col p-6">
         <div className="flex items-center gap-3 text-2xs uppercase tracking-eyebrow text-gold-600">

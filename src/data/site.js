@@ -77,7 +77,6 @@ export const campusQuote = {
 export const recognitions = [
   { label: 'National Medical Commission', logo: '/images/recognition/nmc.png' },
   { label: 'University Grants Commission', logo: '/images/recognition/ugc.png' },
-  { label: 'Indian Nursing Council', logo: '/images/recognition/inc.png' },
   { label: 'Madhya Pradesh Private University Regulatory Commission', logo: '/images/recognition/mppurc.png' },
   { label: 'NABH accredited', logo: '/images/recognition/nabh.png' },
   { label: 'NABL accredited', logo: '/images/recognition/nabl.png' },

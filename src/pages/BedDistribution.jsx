@@ -28,14 +28,21 @@ function toAccordionItem(department) {
 function DepartmentBody({ department }) {
   return (
     <div>
-      <ul className="grid gap-2 sm:grid-cols-2">
+      {/* One compact tile per ward: the name sits directly over its bed
+          count, so the two read as a pair instead of across a wide gap. */}
+      <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4">
         {department.wards.map((ward, i) => (
-          <li key={`${ward.name}-${i}`} className="flex items-center justify-between gap-4 text-sm text-muted">
-            <span className="flex gap-3">
-              <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold-500" aria-hidden="true" />
+          <li
+            key={`${ward.name}-${i}`}
+            className="rounded-xl border border-line bg-surface px-4 py-3 transition-colors duration-300 hover:border-gold-400"
+          >
+            <p className="truncate text-xs font-medium text-muted" title={ward.name}>
               {ward.name}
-            </span>
-            <span className="font-medium text-brand-900">{ward.beds} beds</span>
+            </p>
+            <p className="mt-1 flex items-baseline gap-1.5">
+              <span className="font-display text-2xl leading-none text-brand-900">{ward.beds}</span>
+              <span className="text-2xs uppercase tracking-eyebrow text-muted">beds</span>
+            </p>
           </li>
         ))}
       </ul>

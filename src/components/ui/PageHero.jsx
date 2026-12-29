@@ -31,7 +31,7 @@ const SECTIONS = {
   'Clinical Departments': { image: '/images/courses/clinical-rounds.jpg', accent: 'gold' },
   'Pre-Clinical Departments': { image: '/images/courses/anatomy-lab.jpg', accent: 'gold' },
   Antiragging: { image: '/images/antiragging/poster-1.jpg', accent: 'amber' },
-  Events: { image: '/images/gallery/gallery-3.jpg', accent: 'amber' },
+  Happenings: { image: '/images/gallery/gallery-3.jpg', accent: 'amber' },
   'Important Links': { image: '/images/campus/library.jpg', accent: 'pine' },
   'Quick Links': { image: '/images/campus/lecture-hall.jpg', accent: 'teal' },
 }
@@ -57,9 +57,10 @@ const FOCUS = {
   '/images/campus/hero.jpg': '50% 55%',
   '/images/campus/aerial.jpg': '50% 45%',
   '/images/campus/hospital.jpg': '50% 40%',
+  '/images/facilities/academics-banner.jpg': '50% 55%',
   '/images/gallery/gallery-11.jpg': '50% 28%',
   '/images/news/convocation.jpg': '50% 12%',
-  '/images/gallery/convocation/convocation-02.webp': '50% 72%',
+  '/images/gallery/gallery-hero.jpg': '50% 60%',
   // Event photographs (used as banners on /events/:slug)
   '/images/news/republic-day.jpg': '50% 60%',
   '/images/news/ai-healthcare.jpg': '50% 60%',

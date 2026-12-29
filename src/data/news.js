@@ -41,8 +41,8 @@ export const news = [
     title: "World Suicide Prevention Day",
     date: '2026-09-10',
     category: 'Activities / Events',
-    excerpt: "A mental health and suicide prevention awareness programme, organised with the Institute of Nursing and the Department of Allied & Rehabilitation Sciences.",
-    body: "Amaltas University organized a Mental Health & Suicide Prevention Awareness Program in collaboration with the Institute of Nursing and the Department of Allied & Rehabilitation Sciences.\n\nThe program highlighted the importance of open conversations about mental health, active listening, emotional support, and timely professional help.\n\nChief Guest Dr. Vijaya Sakpal encouraged everyone to stand by those facing stress, loneliness, hopelessness, or emotional distress. The event was chaired by Vice Chancellor Dr. R.K. Singh, with the presence of university officials, principals, faculty members, and students.\n\nTogether, let’s create a compassionate environment where seeking help is never a hesitation.",
+    excerpt: "A mental health and suicide prevention awareness programme, organised with the Department of Allied & Rehabilitation Sciences.",
+    body: "Amaltas University organized a Mental Health & Suicide Prevention Awareness Program in collaboration with the Department of Allied & Rehabilitation Sciences.\n\nThe program highlighted the importance of open conversations about mental health, active listening, emotional support, and timely professional help.\n\nChief Guest Dr. Vijaya Sakpal encouraged everyone to stand by those facing stress, loneliness, hopelessness, or emotional distress. The event was chaired by Vice Chancellor Dr. R.K. Singh, with the presence of university officials, principals, faculty members, and students.\n\nTogether, let’s create a compassionate environment where seeking help is never a hesitation.",
     image: '/images/news/suicide-prevention-day-2026.jpg',
     gallery: ['/images/news/gallery/world-suicide-prevention-day-2026__1.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__2.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__3.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__4.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__5.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__6.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__7.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__8.jpg', '/images/news/gallery/world-suicide-prevention-day-2026__9.jpg'],
   },
@@ -380,7 +380,7 @@ export const news = [
     excerpt: 'Students and faculty led an AIDS awareness rally on World AIDS Day.',
     body: 'AIDS Awareness Rally by Amaltas on World AIDS Day”\n' +
       'Amaltas University & Hospital inaugurated the AIDS Awareness Week (1–7 December) with a grand awareness rally in Dewas city.\n' +
-      'Students from the Medical College, Nursing College, Ayurvedic College, Pharmacy College and Homoeopathy College actively participated, spreading the message of HIV/AIDS prevention and awareness.\n' +
+      'Students from the Medical College, Ayurvedic College, Pharmacy College and Homoeopathy College actively participated, spreading the message of HIV/AIDS prevention and awareness.\n' +
       'Distinguished Presence:\n' +
       'Hon’ble Vice Chancellor – Dr. Sharadchandra Wankhede\n' +
       'Dean – Dr. A.K. Pithwa\n' +

@@ -69,7 +69,7 @@ export const contentPages = {
   'academic-and-hospital-facilities': {
     title: 'Academic and Hospital Facilities',
     breadcrumb: 'Infrastructure',
-    heroImage: '/images/campus/hospital.jpg', // the hospital block
+    heroImage: '/images/facilities/academics-banner.jpg', // students in a lecture hall
     lede: 'A 1,460-bed teaching hospital — outpatient, inpatient, intensive care and round-the-clock emergency services on one campus.',
     blocks: [
       {
@@ -87,6 +87,18 @@ export const contentPages = {
         eyebrow: 'The hospital',
         body: [
           'Amaltas Institute of Medical Sciences, owned by Amaltas Educational Welfare Society, was founded along with the 300 bedded Amaltas Hospital. The hospital has since grown to 1,460 beds (1,260 broad speciality and 200 super speciality) with OPD/IPD and casualty services providing world class medical, health care and investigation facilities, and serves as the clinical training centre for medical students.',
+        ],
+      },
+      {
+        type: 'gallery',
+        heading: 'Smart Classrooms',
+        navLabel: 'Classrooms',
+        columns: 3,
+        ratio: 'aspect-[2/1]',
+        items: [
+          { src: '/images/facilities/smart-classroom-1.jpg', alt: 'Students in white coats in a tiered smart lecture hall', caption: 'Lecture hall, 23 March 2026' },
+          { src: '/images/facilities/smart-classroom-2.jpg', alt: 'Students in an auditorium-style smart classroom during a projected presentation', caption: 'Projected presentation, 31 July 2026' },
+          { src: '/images/facilities/smart-classroom-3.jpg', alt: 'An applied physiology lecture on the projector screen in a smart classroom', caption: 'Applied physiology lecture' },
         ],
       },
       {
@@ -386,10 +398,10 @@ export const contentPages = {
   },
 
   'library-photography': {
-    title: 'Library & Photography',
+    title: 'Library and Skill Lab',
     breadcrumb: 'Infrastructure',
     heroImage: '/images/facilities/reading-room.jpg', // the reading room
-    lede: 'A 26,200 sq. ft. central library open from 8am to 10pm, and a modern central photography section.',
+    lede: 'A 26,200 sq. ft. central library open from 8am to 10pm, a skill lab with laparoscopic endo-trainers and training manikins, and a modern central photography section.',
     blocks: [
       {
         type: 'stats',
@@ -414,6 +426,18 @@ export const contentPages = {
         alt: 'The central library at Amaltas Institute of Medical Sciences',
         caption: 'The central library, on the ground floor of the college building.',
         bleed: true,
+      },
+      {
+        type: 'gallery',
+        heading: 'Inside the Library',
+        navLabel: 'Photos',
+        columns: 3,
+        ratio: 'aspect-[16/9]',
+        items: [
+          { src: '/images/facilities/library-reading-hall.jpg', alt: 'Reading hall with tables and book cabinets labelled by subject', caption: 'Reading hall' },
+          { src: '/images/facilities/library-e-library.jpg', alt: 'Row of computer workstations in the e-library', caption: 'E-library cum computer lab' },
+          { src: '/images/facilities/library-journals.jpg', alt: 'Indian and foreign journals laid out on tables in the journal section', caption: 'Journal section' },
+        ],
       },
       {
         type: 'table',
@@ -474,6 +498,20 @@ export const contentPages = {
             title: 'Journal Section',
             list: ['76 Indian journals', '30 foreign journals', '40 internet nodes'],
           },
+        ],
+      },
+      {
+        type: 'gallery',
+        heading: 'Skill Lab',
+        columns: 3,
+        ratio: 'aspect-square',
+        items: [
+          { src: '/images/facilities/skill-lab-endotrainer-1.jpg', alt: 'Laparoscopic endo-trainer with an instrument inserted through a port', caption: 'Laparoscope endo-trainer' },
+          { src: '/images/facilities/skill-lab-endotrainer-2.jpg', alt: 'Laparoscopic endo-trainer set up below a monitor, with instruments laid out beside it', caption: 'Endo-trainer with monitor' },
+          { src: '/images/facilities/skill-lab-endotrainer-3.jpg', alt: 'Suturing practice on the endo-trainer shown on the monitor', caption: 'Suturing practice on the endo-trainer' },
+          { src: '/images/facilities/skill-lab-airway.jpg', alt: 'Training manikin of the head, neck and chest on a skill lab table', caption: 'Training manikin' },
+          { src: '/images/facilities/skill-lab-manikin.jpg', alt: 'Full-body patient manikin on a hospital bed in the skill lab', caption: 'Patient manikin' },
+          { src: '/images/facilities/skill-lab-burns-chart.jpg', alt: 'Teaching charts in the skill lab, including body surface area percentages', caption: 'Teaching charts' },
         ],
       },
       {
@@ -654,7 +692,6 @@ export const contentPages = {
         heading: 'Fee structure',
         items: [
           { label: 'Fees of MBBS, Post Graduate & Speciality Courses (Sept 2026)', href: '/documents/fees/Fees-Letter-MBBS-PG-Speciality-2026.pdf' },
-          { label: 'Fees of MBBS & Post Graduate Courses (2025-26)', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2025/12/AIMS-Fee_2025-26.pdf' },
           { label: 'Fees of Super Speciality Courses & Stipend (18.08.2026)', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2026/08/AIMS.DN_.2026.464-dated-18.08.2026.pdf' },
         ],
       },
@@ -1000,8 +1037,6 @@ export const contentPages = {
           { label: '1st Renewal Letter', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/MCI-Renewal-permission.pdf' },
           { label: 'Affiliation MPMSU', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Affiliation-MPMSU.pdf' },
           { label: 'Permission for MBBS', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-1.pdf' },
-          { label: 'Permission for B.Sc. Nursing', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-3.pdf' },
-          { label: 'Permission for M.Sc. Nursing', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/Annexure-J-4.pdf' },
           { label: 'MCI Permission 4th Renewal, 5th Batch 2020-21', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/MCI-Permission-4th-Renewal-5th-Batch-2020-21.pdf' },
           { label: 'NMC Permission 2023-24 Batch, 250 seats', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/NMC-Permission-2023-24-Btach-250-Seats.pdf' },
           { label: 'NMC Permission 2024-25, 250 seats', href: 'https://amaltasmedicalcollege.in/wp-content/uploads/2024/08/NMC-Permission-Original-2024-25-250-Seats.pdf' },

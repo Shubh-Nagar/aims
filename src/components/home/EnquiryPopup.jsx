@@ -12,7 +12,7 @@ const STORAGE_KEY = 'aims-enquiry-popup-seen'
 const TRIGGER_SCREENS = 1.5
 
 const PERKS = [
-  'MBBS, MD/MS and nursing programmes',
+  'MBBS, MD/MS and super-speciality programmes',
   'Clinical training at the on-campus Amaltas Hospital',
   `A ${site.heroKicker.split(' ')[0]} acre residential campus near Dewas`,
 ]
